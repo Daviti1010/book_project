@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Books</title>
+  <link href="/styles/main.css" rel="stylesheet" type="text/css">
+
+</head>
+<body>
+
+  <div class="add-btn-container">
+    <a href="/add" class="btn add-btn">➕ Add Book</a>
+  </div>
+
+<h1>My Books</h1>
+
+  <div class="sort-container">
+    <a href="/?sort=year" class="btn sort-btn">Sort by Year ↓</a>
+    <a href="/?sort=rating" class="btn sort-btn">Sort by Rating ↓</a>
+  </div>
+
+<div id="books-container">
+  <% books.forEach(book => { %>
+    <div class="book-card" data-title="<%= book.name %>">
+      <div class="cover-placeholder">Loading cover...</div>
+      <div class="book-info">
+        <h2 id="bname"><%= book.name %></h2>
+        <p id="author"><em>Author:</em> <%= book.author %></p>
+        <p id="rating"><em>Rating:</em> <%= book.rating %></p>
+        <p id="year"><em>Release Date:</em> <%= book.year %></p>
+        <a href="/book/<%= book.id %>" class="read-btn">📖 Read</a>
+      </div>
+    </div>
+  <% }) %>
+</div>
+
+
+  <script src="/js/covers.js"></script>
+</body>
+</html>

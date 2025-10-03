@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title><%= book.name %></title>
+  <link href="/styles/edit.css" rel="stylesheet" type="text/css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Edit Book</h1>
+    <form action="/edit/<%= book.id %>" method="POST">
+      <input id="name" type="text" name="name" value="<%= book.name %>" required>
+      <input id="author" type="text" name="author" value="<%= book.author %>" required>
+      <input id="rating" type="number" step="0.1" name="rating" value="<%= book.rating %>" required>
+        <input id="description" type="text" name="description" value="<%= book.description %>" required>
+
+      <button type="submit" class="btn save-btn">Save Changes</button>
+    </form>
+
+    <a href="/book/<%= book.id %>" class="btn back-btn">⬅ Cancel</a>
+  </div>
+</body>
+</html>

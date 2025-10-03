@@ -1,0 +1,137 @@
+body {
+    background-color: blanchedalmond;
+}
+
+#year {
+    padding-bottom: 15px;
+}
+
+#books-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  max-width: 900px;
+  margin: 0 auto;
+  font-family: Arial, sans-serif;
+}
+
+.book-card {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 25px;
+  border-radius: 14px;
+  color: #fff;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+}
+
+.book-card img {
+  width: 180px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.book-info {
+  flex: 1;
+}
+
+.book-info h2 {
+  margin: 0 0 12px;
+  font-size: 26px;
+  color: #ffd700;
+}
+
+.book-info p {
+  margin: 6px 0;
+  font-size: 18px;
+  color: red;
+}
+
+.read-btn {
+    margin-top: 15px;
+    padding: 12px 24px;
+    background-color: #1e88e5;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.read-btn:hover {
+  background-color: #1565c0;
+  transform: translateY(-2px) scale(1.05);
+}
+
+#bname {
+    color: black;
+}
+
+#addbutton {
+  display: inline-block;
+  margin: 20px auto;
+  padding: 12px 24px;
+  background-color: #28a745;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#addbutton:hover {
+  background-color: #218838;
+  transform: translateY(-2px) scale(1.05);
+}
+
+
+.add-btn-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
+
+.add-btn {
+  background-color: #28a745;
+  color: #fff;
+  padding: 12px 20px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 2px 4px 10px rgba(0,0,0,0.25);
+  transition: all 0.3s ease;
+}
+
+.add-btn:hover {
+  background-color: #218838;
+  transform: translateY(-2px) scale(1.05);
+}
+
+
+.sort-container {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.sort-btn {
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin: 0 10px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background-color 0.3s;
+}
+
+.sort-btn:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color:blanchedalmond;
+  margin: 0;
+  padding: 20px;
+  color: #333;
+}
+
+.book-details {
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.book-cover img {
+  max-width: 210px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin-bottom: 20px;
+}
+
+.book-description {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.book-description h2 {
+  margin-top: 0;
+  color: #444;
+}
+
+.home-page, .edit-page, .delete-page {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+}
+
+.home-page {
+  background: #6c757d;
+  color: #fff;
+}
+
+.home-page:hover {
+  background: #5a6268;
+  transform: translateY(-2px);
+}
+
+.edit-page {
+  background: #007bff;
+  color: #fff;
+}
+
+.edit-page:hover {
+  background: #0056b3;
+  transform: translateY(-2px);
+}
+
+.delete-page {
+  background: #dc3545;
+  color: #fff;
+}
+
+.delete-page:hover {
+  background: #c82333;
+  transform: translateY(-2px);
+}
+.action-btns {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
